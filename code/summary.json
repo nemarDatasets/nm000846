@@ -1,0 +1,12 @@
+{
+  "id": "dataverse_10_17026_dans_x75_ksb6",
+  "cid": "dataverse:10.17026/dans-x75-ksb6",
+  "format": "table",
+  "n_selected": 62,
+  "n_ok": 62,
+  "n_fail": 0,
+  "subjects": 31,
+  "hours": 6.409,
+  "rt_all": true,
+  "converter_commit": "db69ab7eac"
+}

@@ -1,0 +1,28 @@
+{
+  "Name": "fNIRS during conflicting gestures and words in healthy adults (Noah et al. 2017)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Noah, J."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17026/dans-x75-ksb6",
+    "https://doi.org/10.1371/journal.pone.0173525"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "db69ab7eac",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17026/dans-x75-ksb6",
+      "URL": "https://doi.org/10.17026/DANS-X75-KSB6"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0173525)."
+}

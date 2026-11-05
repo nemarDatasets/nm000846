@@ -1,0 +1,65 @@
+# Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+&lt;p&gt;Raw and First Level Analyzed data from Shimadzu fNRIS from this project.&lt;/p&gt;&lt;p&gt;The interpretation of social cues is a fundamental function of human social behavior, and resolution of inconsistencies between spoken and gestural cues plays an important role in successful [...]
+
+## Source
+
+- Repository: dataverse (dataverse:10.17026/dans-x75-ksb6)
+- Dataset DOI: https://doi.org/10.17026/dans-x75-ksb6
+- URL: https://doi.org/10.17026/DANS-X75-KSB6
+- Authors (from the source dataset description; the repository account list differs): Noah, J.
+- Publication year: 2017
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.1371/journal.pone.0173525 (Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 62 of 62 selected (table files in the release); subjects: 31; total duration: 6.409 h.
+- fNIRS recording files found by the census, by format: {'table': 62}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'omm': 62, 'csv': 62, 'img': 12, 'hdr': 12, 'xml': 4, 'mat': 4}. They stay available from the source repository.
+- Not converted: Shimadzu .OMM binaries, the per-recording protocol files (.csv; 0 event records), SPM first-level results (img/hdr/mat) and repository XML.
+- Tasks (BIDS task labels): Color, Gesture.
+- Device (census): Shimadzu.
+- Signal type (census): Hb concentration (table names/headers); vendor binary (Shimadzu .omm).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 6076, 'NIRSCWHBR': 6076}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 31 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- The release names files by study code and acquisition time only. Each participant = one Color and one Gesture export of the same day, matched by start time (7-30 min apart; sessions on the same day are >= 60 min apart). Labels p001.. follow recording order.
+
+## Conversion
+
+- Shimadzu LABNIRS/FOIRE text exports were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR; the HbT columns were left out, see the notes); values are unchanged. Source/detector indices are the probe pairs listed in the export header; no positions are stored (optodes n/a).
+- Shimadzu text exports; only files whose header ends in a Time(sec)/oxyHb table are signals.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal; for channels left out by the dataset config, see the notes, the comparison is with the source without them), and by counting events independently in the source.
+- 62 of 62 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: HbT channels that equal HbO+HbR of the same source-detector pair (relative difference <= 1e-4) are not converted, because mne.io.read_raw_snirf reads processed SNIRF only as optical density or HbO/HbR (dataset config exclude_hbt); Shimadzu text export (Hb values as exported; unit not stated in the file); Mark column codes -> events; hemoglobin values are in mM.cm (concentration x path length) as released (from the documented export convention of the software, not the dataset (Shimadzu brochure C297-E089C, Near-Infrared Optical Brain-Function Imaging Systems (2023), p.4 and p.13: https://www.shimadzu.com/an/sites/shimadzu.com.an/files)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from paper (confirmed link, PLoS ONE 2017, doi:10.1371/journal.pone.0173525, Europe PMC fullTextXML PMC5344449, Materials and methods > Functional Near-Infrared Spectroscopy (fNIRS) signal acquisition): "As is standard for Shimadzu NIRS devices, each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm)." (replaces the census value '780; 805', which dropped 830); source/detector pairs from the export header pair list (98 pairs).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Hemoglobin unit | mM*cm | Shimadzu brochure C297-E089C, Near-Infrared Optical Brain-Function Imaging Systems (2023), p.4 and p.13: https://www.shimadzu.com/an/sites/shimadzu.com.an/fi... | "Since the exact path traversed by the light through the body (optical path length) cannot be determined, it is not possible to calculate the Hb concentration as an absolute value. Therefore, the change in Hb (change in Hb concentration multiplied by the path length) is determined instead." Fig. axis: "Hb concentration fluctuations (mM cm)" | software-convention |
+
+- Flag: Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Hemoglobin values are in mM.cm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.cm. To get a concentration change, divide by the path length (source-detector distance x DPF): Shimadzu LABNIRS/FOIRE/LIGHTNIRS Hb output = concentration change x optical path length in mM*cm (manufacturer documentation); divide by the path length (source-detector distance, 3 cm for the standard adult probe per the same brochure, x DPF) to get mM. Magnitude check: released values are ~0.01-0.02, inside the brochure example range of +-0.06 mM cm..
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 0 events over all runs.
+- The converted files carry no events. The exports carry no event markers (Mark column 0 apart from a start flag) and the accompanying protocol files record 0 events.
+
