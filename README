@@ -63,3 +63,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - 0 events over all runs.
 - The converted files carry no events. The exports carry no event markers (Mark column 0 apart from a start flag) and the accompanying protocol files record 0 events.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dataverse_10.17026_dans-x75-ksb6/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 136 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e+1); declared unit implies median SD 130 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e+1); hbr: declared unit implies median SD 98.4 uM (outside 0.005-50.0 uM); magnitudes fi); channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.1371_journal.pone.0173525.pdf: open-access PDF of the paper (CC-BY).

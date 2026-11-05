@@ -1,0 +1,48 @@
+{
+ "id": "dataverse_10_17026_dans_x75_ksb6",
+ "cid": "dataverse:10.17026/dans-x75-ksb6",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1521,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1178,
+   "warning:JSON_KEY_RECOMMENDED": 280,
+   "warning:EVENTS_TSV_MISSING": 62,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 62,
+  "ok": 62,
+  "data_exact": 62,
+  "n_times_ok": 62,
+  "time_equal": 62,
+  "mne_ok": 62
+ },
+ "events": {
+  "expected": 0,
+  "tsv": 0,
+  "src_stim_rows": 0,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 254,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 2
+ },
+ "files": 254,
+ "bytes": 428709292,
+ "subjects": 31,
+ "hours": 6.409,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

@@ -1,0 +1,38 @@
+{
+ "reader": "shimadzu_txt",
+ "table_note": "Shimadzu text exports; only files whose header ends in a Time(sec)/oxyHb table are signals.",
+ "allow_failures": false,
+ "task_regex": "gesture_stroop/(Color|Gesture)/",
+ "subjects_expected": 31,
+ "subjects_evidence": "31 Color + 31 Gesture exports; the file names carry no subject ID (a study code and the acquisition date/time). Paired per date in start-time order: every date has as many Color as Gesture files, each pair starts 7-30 min apart, and sessions on one date start >= 60 min apart (checked on all 62 census paths). Paper (PMC5344449, Participants): \"Thirty-one healthy subjects ... participated\"",
+ "authors": [
+  "Noah, J."
+ ],
+ "events_note": "The exports carry no event markers (Mark column 0 apart from a start flag) and the accompanying protocol files record 0 events.",
+ "not_converted_note": "Not converted: Shimadzu .OMM binaries, the per-recording protocol files (.csv; 0 event records), SPM first-level results (img/hdr/mat) and repository XML.",
+ "subject_pair_by_time": {
+  "regex": "_(\\d{8})_(\\d{6})\\.TXT$",
+  "max_gap_min": 45
+ },
+ "participants_note": [
+  "The release names files by study code and acquisition time only. Each participant = one Color and one Gesture export of the same day, matched by start time (7-30 min apart; sessions on the same day are >= 60 min apart). Labels p001.. follow recording order."
+ ],
+ "exclude_hbt": true,
+ "wavelengths": [
+  780,
+  805,
+  830
+ ],
+ "wavelengths_evidence": "paper (confirmed link, PLoS ONE 2017, doi:10.1371/journal.pone.0173525, Europe PMC fullTextXML PMC5344449, Materials and methods > Functional Near-Infrared Spectroscopy (fNIRS) signal acquisition): \"As is standard for Shimadzu NIRS devices, each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm).\" (replaces the census value '780; 805', which dropped 830)",
+ "sidecar_extra": {
+  "SourceWavelengths_nm": [
+   780,
+   805,
+   830
+  ],
+  "SourceWavelengthsDescription": "probe wavelengths from paper (confirmed link, PLoS ONE 2017, doi:10.1371/journal.pone.0173525, Europe PMC fullTextXML PMC5344449, Materials and methods > Functional Near-Infrared Spectroscopy (fNIRS) signal acquisition): \"As is standard for Shimadzu NIRS devices, each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm).\" (replaces the census value '780; 805', which dropped 830)"
+ },
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}
