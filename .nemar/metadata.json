@@ -1,9 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during conflicting gestures and words in healthy adults (Noah et al. 2017)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing Color and Gesture tasks designed to probe neural responses to conflict between spoken words and gestures. The study examines a domain-specific role of a temporal-parietal complex in resolving inconsistencies between verbal and gestural social cues. This copy is a BIDS-NIRS (SNIRF) conversion of the public Shimadzu release, containing oxy- and deoxyhemoglobin channels across 62 recordings.",
+  "methods_description": "fNIRS was recorded with a Shimadzu system using laser diodes at three wavelengths (780, 805, 830 nm) and 98 source-detector pairs. Each participant completed one Color and one Gesture session on the same day. Shimadzu text exports were converted to SNIRF with HbO/HbR channels in mM*cm, without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Noah, J.": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "gesture"
+    },
+    {
+      "term": "speech-gesture conflict"
+    },
+    {
+      "term": "temporal-parietal cortex"
+    },
+    {
+      "term": "social cognition"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17026/dans-x75-ksb6",
@@ -26,48 +54,30 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS during conflicting gestures and words in healthy adults (Noah et al. 2017)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "408 MB (63 files)"
+    "2.13 GB (263 files)"
   ],
   "formats": [
+    ".OMM",
+    ".TXT",
+    ".csv",
+    ".hdr",
+    ".img",
     ".json",
+    ".mat",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing Color and Gesture tasks designed to probe conflict between spoken words and gestural cues. The data were acquired with a Shimadzu system and converted to BIDS-NIRS (SNIRF) from the original public release. The study examines the role of a temporal-parietal complex in resolving conflict between gestures and words.",
-  "methods_description": "Shimadzu fNIRS recordings with laser diodes at 780, 805 and 830 nm. Hemoglobin (HbO/HbR) text exports were converted to SNIRF 1.1 without filtering or resampling. Each participant has one Color and one Gesture recording.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Gestures",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005868"
-    },
-    {
-      "term": "language"
-    },
-    {
-      "term": "conflict processing"
-    },
-    {
-      "term": "temporal-parietal cortex"
-    }
-  ],
-  "source_hash": "7419208ba0e7fc3164daafdf54dafa713fc96dd296870faa5aff3f777cc2717f"
+  "source_hash": "cb893e80a6a1d25067644a690995bebc750624d481276c1881b8e1397d53f9ea"
 }
