@@ -1,0 +1,358 @@
+{
+ "nm": "nm000846",
+ "written_utc": "2026-11-08T16:55:10Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000846",
+  "branch": "main",
+  "sha": "de307a332e3e542cf6073618d1d7d64119fa705a",
+  "commit_date": "2026-11-05T16:03:16+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 208 files), code/ (conversion code db69ab7eac, review, gate), code/qc/ (units, channels), sourcedata/paper/ (OA PDF)",
+  "cloned_utc": "2026-11-08T15:29:13Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0173525",
+  "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable",
+  "indexed_text": "text/nm000846__0.txt",
+  "kind": "paper",
+  "first_author": "Jack Adam Noah",
+  "year": 2017,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000846.txt",
+  "meta": "text/nm000846.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "DANS record with the paper's title: raw and first-level Shimadzu fNIRS data of this project",
+    "deposit": "ReferencesAndLinks https://doi.org/10.17026/dans-x75-ksb6 and doi 10.1371/journal.pone.0173525",
+    "quote": "Raw and First Level Analyzed data from Shimadzu fNRIS from this project.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17026%2Fdans-x75-ksb6 [repository record (DataCite / repository API); paper doi:10.17026/dans-x75-ksb6; record > description (Abstract), paragraph 5 of text/nm000846__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "31 healthy subjects analysed (2 more recorded and excluded)",
+    "deposit": "31 sub-* folders, 62 recordings (2 tasks)",
+    "quote": "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years; 100% righthanded [27]) participated in the experiment.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "Gesture Stroop and Color Stroop tasks (12 x 15 s blocks each)",
+    "deposit": "TaskName Gesture (31) and Color (31)",
+    "quote": "For each task, twelve 15-second task blocks were interleaved with 15-second rest periods",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 21 of text/nm000846__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "LABNIRS (Shimadzu), 780/805/830 nm, 30 emitters, 29 detectors, 98 channels",
+    "deposit": "Shimadzu LABNIRS, 10.7527 Hz; 30 sources, 29 detectors, 98 pairs",
+    "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Noah JA, Dravida S, Zhang X, Yahil S, Hirsch J",
+    "deposit": "Authors: Noah, J."
+   },
+   {
+    "what": "dates",
+    "paper": "PLOS ONE 2017",
+    "deposit": "DANS dans-x75-ksb6 (2017)"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "Shimadzu",
+    "file": "sub-p001/nirs/sub-p001_task-Color_nirs.json (Manufacturer; 1 distinct value(s) over 62 sidecars)"
+   },
+   "paper": {
+    "value": "Shimadzu",
+    "quote": "Hemodynamic signals were acquired using a multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu Corp., Kyoto, Japan).",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "LABNIRS",
+    "quote": "Hemodynamic signals were acquired using a multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu Corp., Kyoto, Japan).",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": "[780, 805, 830]",
+    "file": "sub-p001/nirs/sub-p001_task-Color_nirs.json (SourceWavelengths_nm)"
+   },
+   "paper": {
+    "value": [
+     780,
+     805,
+     830
+    ],
+    "quote": "each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm)",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 24 of text/nm000846__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.7527,
+    "file": "sub-p001/nirs/sub-p001_task-Color_nirs.json (SamplingFrequency; 1 distinct value(s) over 62 sidecars)"
+   },
+   "paper": {
+    "value": 37.04,
+    "quote": "Signals were recorded at 27msec per sample.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 24 of text/nm000846__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "stated as 27 ms per sample (= 37.04 Hz); the released export is at 10.75 Hz"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 30,
+    "file": "sub-p001/nirs/sub-p001_task-Color_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 62 sidecars)"
+   },
+   "paper": {
+    "value": 30,
+    "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 29,
+    "file": "sub-p001/nirs/sub-p001_task-Color_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 62 sidecars)"
+   },
+   "paper": {
+    "value": 29,
+    "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 98,
+    "file": "sub-p001/nirs/sub-p001_task-Color_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 98,
+    "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "Each participant was fitted with an optode cap with predefined channel distances of 3 cm.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "optode holder cap",
+    "quote": "Placement of the most anterior channel of the optode holder cap was centered 1 cm above nasion.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Cz",
+     "T3",
+     "T4"
+    ],
+    "quote": "The anatomical locations of optodes in relation to standard head landmarks including inion, nasion, Cz, and left (T3) and right (T4) ears, were determined for each participant",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "landmarks for digitization (also inion, nasion); the most anterior channel was centred 1 cm above nasion"
+  },
+  {
+   "fact": "placement.digitized",
+   "deposit": {
+    "value": "no optode coordinates (n/a)",
+    "file": "sub-p001/nirs/sub-p001_optodes.tsv"
+   },
+   "paper": {
+    "value": "yes",
+    "quote": "were determined for each participant using a Patriot 3D Digitizer (Polhemus, Colchester, VT)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.digitizer",
+   "deposit": null,
+   "paper": {
+    "value": "Polhemus Patriot 3D Digitizer",
+    "quote": "were determined for each participant using a Patriot 3D Digitizer (Polhemus, Colchester, VT)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "frontal areas",
+     "parietal areas",
+     "temporal areas"
+    ],
+    "quote": "to generate a 98-channel layout covering frontal, parietal, and temporal areas",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 25 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "no occipital coverage"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 31,
+    "file": "sub-* folders (31); participants.tsv rows 31"
+   },
+   "paper": {
+    "value": 33,
+    "quote": "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years; 100% righthanded [27]) participated in the experiment. || Data were collected from two additional subjects that did not contribute to behavioral or neuroimaging results",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "31 analysed (= release) + 2 recorded and excluded (response times above twice the group mean)"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 24.9,
+    "quote": "mean age: 24.9 +/- 7.5 years",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "31 analysed subjects"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 7.5,
+    "quote": "mean age: 24.9 +/- 7.5 years",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "mean age: 24.9 +/- 7.5 years",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Yale University Human Investigation Committee",
+   "quote": "Participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC #1501015178)",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+  },
+  "protocol_number": {
+   "value": "HIC #1501015178",
+   "quote": "approved by the Yale University Human Investigation Committee (HIC #1501015178), which specifically approved this study",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent",
+   "quote": "Participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during conflicting gestures and words in healthy adults (Noah et al. 2017)",
+  "parsed": {
+   "surname": "Noah",
+   "year": 2017
+  },
+  "document_first_author": "Jack Adam Noah",
+  "document_year": 2017,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "vague",
+   "why": "no standard placement system named"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}
