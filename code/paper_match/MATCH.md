@@ -2,7 +2,7 @@
 
 - Paper: Jack Adam Noah (first author) (2017). Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex. PLoS ONE. https://doi.org/10.1371/journal.pone.0173525
 - Association: confirmed (data statement: DANS record with the paper's title: raw and first-level Shimadzu fNIRS data of this project / deposit ReferencesAndLinks https://doi.org/10.1702 [...]; N: 31 healthy subjects analysed (2 more recorded and excluded) / deposit 31 sub-* folders, 62 recordings (2 tasks); task: Gesture Stroop and Color Stroop tasks (12 x 15 s blocks each) / deposit TaskName Gesture (31) and Color (31); device: LABNIRS (Shimadzu), 780/805/830 nm, 30 emitters, 29 detectors, 98 channels / deposit Shimadzu LABNIRS, 10.7527 Hz; 30 sources, 29 detectors, 98 pairs; authors: Noah JA, Dravida S, Zhang X, Yahil S, Hirsch J / deposit Authors: Noah, J.).
-- Match made by the facts lane against commit de307a332e3e542cf6073618d1d7d64119fa705a; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit de307a332e3e of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
