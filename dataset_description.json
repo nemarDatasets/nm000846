@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during conflicting gestures and words in healthy adults (Noah et al. 2017)",
+  "Name": "fNIRS during gesture and colour Stroop tasks with conflicting gestures and words in healthy adults (Noah et al. 2017)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -14,7 +14,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "db69ab7eac",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000846/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
