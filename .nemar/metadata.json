@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during gesture and colour Stroop tasks with conflicting gestures and words in healthy adults (Noah et al. 2017)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing gesture and colour Stroop tasks that involve conflict between gestures and spoken or written words. The study examines the neural correlates of gesture-word conflict, with a focus on a domain-specific role for a temporal-parietal complex. Data were recorded with a Shimadzu system and converted to BIDS-NIRS (SNIRF) as HbO/HbR hemoglobin signals.",
-  "methods_description": "Shimadzu LABNIRS fNIRS recordings with emitters at three wavelengths (780, 805, 830 nm) and 98 source-detector pairs. Each participant completed one Color and one Gesture task session on the same day. Hemoglobin values are released in mM*cm and were converted from Shimadzu text exports to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing gesture and colour Stroop tasks. The tasks involved conflict between gestures and words and were used to probe a domain-specific role of a temporal-parietal complex in resolving conflicting social cues. Recordings were made with a Shimadzu system and are provided as hemoglobin (HbO/HbR) concentration signals, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "fNIRS was acquired with a Shimadzu system whose emitter fibers connect to laser diodes at three wavelengths (780, 805 and 830 nm). Each participant completed one Color and one Gesture Stroop session on the same day. Hemoglobin signals are in mM.cm and were converted from Shimadzu text exports to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "temporal-parietal cortex"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "social cues"
     },
     {
-      "term": "Gestures",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005868"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "822202d780a98a4ad9f4a06e0088199096f59f54aea334d35f69d4cb3ff5423e"
+  "source_hash": "df15cdcea321219a2d67914fba39df8ec59d7822e2907f277d754d808a160dd7"
 }
