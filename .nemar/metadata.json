@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during gesture and colour Stroop tasks with conflicting gestures and words in healthy adults (Noah et al. 2017)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing gesture and colour Stroop tasks, in which gestures and spoken or written words conveyed conflicting information. It was acquired with a Shimadzu system to study the neural correlates of conflict between gestures and words, with a focus on a domain-specific temporal-parietal complex. Hemoglobin (HbO/HbR) signals were converted to BIDS-NIRS (SNIRF) from the original public release.",
-  "methods_description": "Shimadzu fNIRS recordings (laser diodes at 780, 805 and 830 nm) were acquired in each participant during a Color task and a Gesture task. Hemoglobin concentration-length changes (mM·cm) were exported as text tables and converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing gesture and colour Stroop tasks with conflicting gestures and words. The data were acquired with a Shimadzu system and are used to study neural correlates of conflict between gestures and words, with a focus on a domain-specific temporal-parietal complex. This copy is a BIDS-NIRS (SNIRF) conversion of the public release, containing oxy- and deoxyhemoglobin channels for 62 recordings.",
+  "methods_description": "fNIRS was recorded with a Shimadzu system (laser diodes at 780, 805 and 830 nm) in two tasks per participant (Color and Gesture Stroop). Text exports of hemoglobin concentration-length changes (mM.cm) were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,18 +20,16 @@
       "term": "gesture"
     },
     {
-      "term": "cognitive conflict"
+      "term": "conflict processing"
     },
     {
       "term": "temporal-parietal cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "social cues"
     },
     {
-      "term": "hemoglobin"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -91,5 +89,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "ab1951dc45151d180f287596b43a8159cb532cc2ed575e45ff91e7d3a542be9b"
+  "source_hash": "8e06cadf3f3fb14ba31de23b5baa2a5417fe3c1d63af1dc07661fdf652f99fe7"
 }
