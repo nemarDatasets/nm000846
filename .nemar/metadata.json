@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during gesture and colour Stroop tasks with conflicting gestures and words in healthy adults (Noah et al. 2017)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy adults performing gesture and colour Stroop tasks. The tasks involved conflict between gestures and words and were used to probe a domain-specific role of a temporal-parietal complex in resolving conflicting social cues. Recordings were made with a Shimadzu system and are provided as hemoglobin (HbO/HbR) concentration signals, converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "fNIRS was acquired with a Shimadzu system whose emitter fibers connect to laser diodes at three wavelengths (780, 805 and 830 nm). Each participant completed one Color and one Gesture Stroop session on the same day. Hemoglobin signals are in mM.cm and were converted from Shimadzu text exports to SNIRF without filtering or resampling.",
+  "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing Color and Gesture tasks, designed to probe neural correlates of conflict between spoken words and gestural cues. The study examines a domain-specific role for a temporal-parietal complex in resolving inconsistencies between verbal and gestural social cues. This copy is a BIDS-NIRS (SNIRF) conversion of the public Shimadzu release, with oxy- and deoxy-hemoglobin channels.",
+  "methods_description": "Data were acquired with a Shimadzu fNIRS system using emitter fibers with laser diodes at three wavelengths (780, 805, 830 nm) and 98 source-detector pairs. Shimadzu text exports of HbO/HbR were converted to SNIRF 1.1 without filtering or resampling. Each participant completed one Color and one Gesture session on the same day.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,24 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Stroop task"
-    },
-    {
       "term": "gesture"
     },
     {
-      "term": "cognitive conflict"
+      "term": "speech-gesture conflict"
     },
     {
       "term": "temporal-parietal cortex"
     },
     {
-      "term": "social cues"
+      "term": "social cognition"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -89,7 +84,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "df15cdcea321219a2d67914fba39df8ec59d7822e2907f277d754d808a160dd7"
+  "source_hash": "e658b4bfd7187a8166827e90a021e347da55249326f0fea233247b31f649e84d"
 }
