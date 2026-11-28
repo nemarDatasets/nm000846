@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing Color and Gesture tasks designed to probe conflict between spoken words and gestural cues. The dataset holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu system and converted to BIDS-NIRS (SNIRF). It supports investigation of a domain-specific role for a temporal-parietal complex in resolving gesture-word conflict.",
-  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS system using emitter fibers at three wavelengths (780, 805, 830 nm) and 98 source-detector pairs. Optical density changes were converted to relative HbO and HbR concentration changes using a modified Beer-Lambert equation. Each participant completed one Color and one Gesture task recording.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing Color and Gesture conflict tasks, used to investigate how the brain resolves inconsistencies between spoken and gestural cues. The release contains oxygenated and deoxygenated haemoglobin concentration changes from a Shimadzu system, converted to BIDS-NIRS (SNIRF). It supports the study of a domain-specific role for a temporal-parietal complex in gesture-word conflict.",
+  "methods_description": "Data were acquired with a Shimadzu LABNIRS fNIRS system during Color and Gesture tasks. Raw optical density changes were converted to relative chromophore concentrations (HbO, HbR) with a modified Beer-Lambert equation. The text exports were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,10 +14,13 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "gesture"
     },
     {
-      "term": "speech-gesture conflict"
+      "term": "conflict processing"
     },
     {
       "term": "temporal-parietal cortex"
@@ -26,7 +29,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "social cognition"
+      "term": "social cues"
     }
   ],
   "related_identifiers": [
@@ -87,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1bb83d185980a807bf4ae28fb8bf42c14e445f0066bf95d951d38934c949c307"
+  "source_hash": "ccf47fd642aeeeb82740f7c9fb491a66f87774bb9daf00a519bfebc398a163b6"
 }
