@@ -1,5 +1,5 @@
 {
-  "Name": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex (fNIRS)",
+  "Name": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -24,7 +24,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17026/dans-x75-ksb6",
+      "DOI": "10.17026/dans-x75-ksb6",
       "URL": "https://doi.org/10.17026/DANS-X75-KSB6"
     }
   ],
@@ -37,5 +37,5 @@
     "NIH Medical Scientist Training Program, T32GM007205",
     "National Institute of Mental Health, R01MH107513"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

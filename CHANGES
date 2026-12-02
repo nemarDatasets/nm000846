@@ -1,3 +1,13 @@
+1.0.12 2026-12-02
+  - Enrichment: Name 'Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex (fNIRS)' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 4 doc/image files.
+  - Enrichment: removed stale file reference sourcedata/paper/10.1371_journal.pone.0173525.pdf from README.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-28
   - SNIRF files: HbO/HbR columns in /nirs/data1 reordered by source-detector pair. channels.tsv rows follow the same order.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
