@@ -15,7 +15,7 @@ Associated paper: Noah et al. (2017). Neural correlates of conflict between gest
 
 ## Citation and contact
 
-Noah, J.. "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex". https://doi.org/10.17026/DANS-X75-KSB6. This deposit is a signal-identical BIDS conversion of that release.
+Noah, J.. "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex". https://doi.org/10.17026/DANS-X75-KSB6. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -36,7 +36,7 @@ Noah, J.. "Neural correlates of conflict between gestures and words: A domain-sp
 
 ## At a glance
 
-- 31 participant(s); 62 SNIRF recording(s); task(s): Color, Gesture; device (sidecar): Shimadzu LABNIRS; sampling 10.7527 Hz (conversion is signal-identical; details in Conversion below).
+- 31 participant(s); 62 SNIRF recording(s); task(s): Color, Gesture; device (sidecar): Shimadzu LABNIRS; sampling 10.7527 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
