@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing Color and Gesture tasks. The tasks probe neural correlates of conflict between gestures and spoken words, with emphasis on a domain-specific role of a temporal-parietal complex. It is a BIDS-NIRS (SNIRF) conversion of a public release and holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system.",
-  "methods_description": "fNIRS data were recorded with a Shimadzu LABNIRS system at about 10.75 Hz. Raw optical density changes were converted to relative chromophore concentrations (HbO, HbR) using a modified Beer-Lambert equation. Shimadzu text exports were converted unchanged to SNIRF 1.1 with BIDS-NIRS metadata. The dataset comprises 62 recordings from 31 participants, one Color and one Gesture session each.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing Color and Gesture tasks, examining the neural correlates of conflict between spoken words and gestural cues. The study highlights a domain-specific role for a temporal-parietal complex in resolving gesture-word conflict. This copy converts the released oxygenated and deoxygenated haemoglobin concentration changes, recorded with a Shimadzu LABNIRS system, to BIDS-NIRS (SNIRF).",
+  "methods_description": "Data were acquired with a Shimadzu LABNIRS continuous-wave fNIRS system at about 10.75 Hz during Color and Gesture tasks. Raw optical density variations were converted to relative chromophore concentration changes (HbO, HbR) with a modified Beer-Lambert equation. The released values were converted unchanged to SNIRF 1.1 files.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,19 +16,20 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "gesture"
     },
     {
-      "term": "semantic conflict"
+      "term": "language conflict"
     },
     {
       "term": "temporal-parietal cortex"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -88,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5c5324cd4ec8fc5804d309f26a34f811adc0109f128f70f42a485cc8d6e4cfff"
+  "source_hash": "52e11672ba8878ed21e5b25d68f5bcc52b2d60a11e8c94287b06fe77a842f69d"
 }
