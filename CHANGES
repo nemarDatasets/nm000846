@@ -1,4 +1,5 @@
 1.0.12 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
