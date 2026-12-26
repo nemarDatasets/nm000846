@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- |
 | device.make | Shimadzu | Shimadzu | agree | "Hemodynamic signals were acquired using a multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu Corp., Kyoto, Japan)." | doi:10.1371/journal.pone.0173525, page 5, paragraph 22 |
 | device.model | not stated | LABNIRS | fill | "Hemodynamic signals were acquired using a multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu Corp., Kyoto, Japan)." | doi:10.1371/journal.pone.0173525, page 5, paragraph 22 |
-| device.wavelengths_nm | [780, 805, 830] | 780, 805, 830 | disagree | "each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm)" | doi:10.1371/journal.pone.0173525, page 5, paragraph 24 |
+| device.wavelengths_nm | [780, 805, 830] | 780, 805, 830 | agree | "each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm)" | doi:10.1371/journal.pone.0173525, page 5, paragraph 24 |
 | device.sampling_rate_hz | 10.7527 | 37.04 | disagree (note: stated as 27 ms per sample (= 37.04 Hz); the released export is at 10.75 Hz) | "Signals were recorded at 27msec per sample." | doi:10.1371/journal.pone.0173525, page 5, paragraph 24 |
 | placement.n_sources | 30 | 30 | agree | "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels." | doi:10.1371/journal.pone.0173525, page 5, paragraph 23 |
 | placement.n_detectors | 29 | 29 | agree | "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels." | doi:10.1371/journal.pone.0173525, page 5, paragraph 23 |

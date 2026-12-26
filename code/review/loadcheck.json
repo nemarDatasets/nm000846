@@ -6,7 +6,7 @@
   {
    "file": "sub-p001/nirs/sub-p001_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p001_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p001_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -233,7 +233,7 @@
   {
    "file": "sub-p001/nirs/sub-p001_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p001_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p001_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -460,7 +460,7 @@
   {
    "file": "sub-p002/nirs/sub-p002_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p002_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p002_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -687,7 +687,7 @@
   {
    "file": "sub-p002/nirs/sub-p002_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p002_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p002_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -914,7 +914,7 @@
   {
    "file": "sub-p003/nirs/sub-p003_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p003_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p003_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -1141,7 +1141,7 @@
   {
    "file": "sub-p003/nirs/sub-p003_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p003_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p003_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -1368,7 +1368,7 @@
   {
    "file": "sub-p004/nirs/sub-p004_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p004_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p004_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -1595,7 +1595,7 @@
   {
    "file": "sub-p004/nirs/sub-p004_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p004_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p004_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -1822,7 +1822,7 @@
   {
    "file": "sub-p005/nirs/sub-p005_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p005_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p005_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -2049,7 +2049,7 @@
   {
    "file": "sub-p005/nirs/sub-p005_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p005_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p005_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -2276,7 +2276,7 @@
   {
    "file": "sub-p006/nirs/sub-p006_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p006_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p006_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -2503,7 +2503,7 @@
   {
    "file": "sub-p006/nirs/sub-p006_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p006_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p006_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -2730,7 +2730,7 @@
   {
    "file": "sub-p007/nirs/sub-p007_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p007_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p007_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -2957,7 +2957,7 @@
   {
    "file": "sub-p007/nirs/sub-p007_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p007_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p007_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -3184,7 +3184,7 @@
   {
    "file": "sub-p008/nirs/sub-p008_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p008_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p008_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -3411,7 +3411,7 @@
   {
    "file": "sub-p008/nirs/sub-p008_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p008_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p008_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -3638,7 +3638,7 @@
   {
    "file": "sub-p009/nirs/sub-p009_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p009_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p009_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -3865,7 +3865,7 @@
   {
    "file": "sub-p009/nirs/sub-p009_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p009_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p009_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -4092,7 +4092,7 @@
   {
    "file": "sub-p010/nirs/sub-p010_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p010_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p010_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -4319,7 +4319,7 @@
   {
    "file": "sub-p010/nirs/sub-p010_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p010_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p010_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -4546,7 +4546,7 @@
   {
    "file": "sub-p011/nirs/sub-p011_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p011_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p011_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -4773,7 +4773,7 @@
   {
    "file": "sub-p011/nirs/sub-p011_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p011_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p011_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -5000,7 +5000,7 @@
   {
    "file": "sub-p012/nirs/sub-p012_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p012_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p012_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -5227,7 +5227,7 @@
   {
    "file": "sub-p012/nirs/sub-p012_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p012_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p012_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -5454,7 +5454,7 @@
   {
    "file": "sub-p013/nirs/sub-p013_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p013_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p013_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -5681,7 +5681,7 @@
   {
    "file": "sub-p013/nirs/sub-p013_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p013_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p013_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -5908,7 +5908,7 @@
   {
    "file": "sub-p014/nirs/sub-p014_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p014_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p014_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -6135,7 +6135,7 @@
   {
    "file": "sub-p014/nirs/sub-p014_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p014_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p014_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -6362,7 +6362,7 @@
   {
    "file": "sub-p015/nirs/sub-p015_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p015_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p015_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -6589,7 +6589,7 @@
   {
    "file": "sub-p015/nirs/sub-p015_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p015_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p015_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -6816,7 +6816,7 @@
   {
    "file": "sub-p016/nirs/sub-p016_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p016_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p016_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -7043,7 +7043,7 @@
   {
    "file": "sub-p016/nirs/sub-p016_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p016_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p016_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -7270,7 +7270,7 @@
   {
    "file": "sub-p017/nirs/sub-p017_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p017_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p017_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -7497,7 +7497,7 @@
   {
    "file": "sub-p017/nirs/sub-p017_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p017_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p017_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -7724,7 +7724,7 @@
   {
    "file": "sub-p018/nirs/sub-p018_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p018_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p018_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -7951,7 +7951,7 @@
   {
    "file": "sub-p018/nirs/sub-p018_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p018_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p018_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -8178,7 +8178,7 @@
   {
    "file": "sub-p019/nirs/sub-p019_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p019_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p019_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -8405,7 +8405,7 @@
   {
    "file": "sub-p019/nirs/sub-p019_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p019_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p019_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -8632,7 +8632,7 @@
   {
    "file": "sub-p020/nirs/sub-p020_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p020_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p020_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -8859,7 +8859,7 @@
   {
    "file": "sub-p020/nirs/sub-p020_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p020_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p020_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -9086,7 +9086,7 @@
   {
    "file": "sub-p021/nirs/sub-p021_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p021_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p021_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -9313,7 +9313,7 @@
   {
    "file": "sub-p021/nirs/sub-p021_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p021_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p021_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -9540,7 +9540,7 @@
   {
    "file": "sub-p022/nirs/sub-p022_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p022_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p022_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -9767,7 +9767,7 @@
   {
    "file": "sub-p022/nirs/sub-p022_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p022_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p022_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -9994,7 +9994,7 @@
   {
    "file": "sub-p023/nirs/sub-p023_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p023_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p023_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -10221,7 +10221,7 @@
   {
    "file": "sub-p023/nirs/sub-p023_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p023_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p023_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -10448,7 +10448,7 @@
   {
    "file": "sub-p024/nirs/sub-p024_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p024_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p024_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -10675,7 +10675,7 @@
   {
    "file": "sub-p024/nirs/sub-p024_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p024_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p024_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -10902,7 +10902,7 @@
   {
    "file": "sub-p025/nirs/sub-p025_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p025_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p025_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -11129,7 +11129,7 @@
   {
    "file": "sub-p025/nirs/sub-p025_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p025_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p025_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -11356,7 +11356,7 @@
   {
    "file": "sub-p026/nirs/sub-p026_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p026_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p026_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -11583,7 +11583,7 @@
   {
    "file": "sub-p026/nirs/sub-p026_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p026_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p026_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -11810,7 +11810,7 @@
   {
    "file": "sub-p027/nirs/sub-p027_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p027_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p027_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -12037,7 +12037,7 @@
   {
    "file": "sub-p027/nirs/sub-p027_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p027_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p027_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -12264,7 +12264,7 @@
   {
    "file": "sub-p028/nirs/sub-p028_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p028_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p028_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -12491,7 +12491,7 @@
   {
    "file": "sub-p028/nirs/sub-p028_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p028_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p028_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -12718,7 +12718,7 @@
   {
    "file": "sub-p029/nirs/sub-p029_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p029_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p029_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -12945,7 +12945,7 @@
   {
    "file": "sub-p029/nirs/sub-p029_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p029_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p029_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -13172,7 +13172,7 @@
   {
    "file": "sub-p030/nirs/sub-p030_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p030_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p030_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -13399,7 +13399,7 @@
   {
    "file": "sub-p030/nirs/sub-p030_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p030_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p030_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -13626,7 +13626,7 @@
   {
    "file": "sub-p031/nirs/sub-p031_task-Color_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p031_task-Color.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-p031_task-Color.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",
@@ -13853,7 +13853,7 @@
   {
    "file": "sub-p031/nirs/sub-p031_task-Gesture_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p031_task-Gesture.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p031_task-Gesture.\n\nThe search strings were:\nWORKSPACE",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D14 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S10_D4 hbo\" will be set to \"misc\".",

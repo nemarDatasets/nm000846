@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Sequential BIDS subject label (sub-p001 to sub-p031). The source release gives no per-participant identifiers."
   }
 }

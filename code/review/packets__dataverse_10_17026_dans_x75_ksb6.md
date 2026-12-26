@@ -1,9 +1,9 @@
 # Review packet: dataverse_10_17026_dans_x75_ksb6
 
 - cid: dataverse:10.17026/dans-x75-ksb6 | family: table | census format: generic:omm; generic:txt | device: Shimadzu | licence: CC0-1.0 | census hours 6.41 | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_17026_dans_x75_ksb6/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/db69ab7eac/scripts/fnirs_bids (commit db69ab7eac)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/db69ab7eac/scripts/fnirs_bids/configs/dataverse_10_17026_dans_x75_ksb6.json
+- BIDS tree: bids
+- converter snapshot: scripts/fnirs_bids (commit db69ab7eac)
+- dataset config: scripts/fnirs_bids/configs/dataverse_10_17026_dans_x75_ksb6.json
 
 ## Gate report
 ```json

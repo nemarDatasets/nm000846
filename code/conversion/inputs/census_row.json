@@ -94,7 +94,7 @@
  "size_gb": "1.92",
  "checksums_available": "yes",
  "checksums_src": "md5 in repository API",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dataverse/10.17026_dans-x75-ksb6",
+ "local_path": "WORKSPACE/fnirs500-20261103/data/dataverse/10.17026_dans-x75-ksb6",
  "mirrors": ":doi:10.17026/dans-x75-ksb6 (decide-loop duplicate); doi:10.17026/dans-x75-ksb6 (decide-loop duplicate); figshare_collection:3713557 (decide-loop duplicate)",
  "flags": "none",
  "notes": "none",

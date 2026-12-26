@@ -14,15 +14,12 @@
   "k": 0,
   "doi": "10.1371/journal.pone.0173525",
   "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
-  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_kind": "paper copy (PDF)",
   "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable",
-  "indexed_text": "text/nm000846__0.txt",
   "kind": "paper",
   "first_author": "Jack Adam Noah",
   "year": 2017,
-  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
-  "plain_text": "text/nm000846.txt",
-  "meta": "text/nm000846.meta.json"
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed."
  },
  "association": {
   "verdict": "confirmed",
@@ -41,7 +38,7 @@
     "deposit": "31 sub-* folders, 62 recordings (2 tasks)",
     "quote": "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years; 100% righthanded [27]) participated in the experiment.",
     "location": "page 3",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
    },
    {
     "what": "task",
@@ -49,7 +46,7 @@
     "deposit": "TaskName Gesture (31) and Color (31)",
     "quote": "For each task, twelve 15-second task blocks were interleaved with 15-second rest periods",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 21 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 21 of text/nm000846__0.txt]"
    },
    {
     "what": "device",
@@ -57,7 +54,7 @@
     "deposit": "Shimadzu LABNIRS, 10.7527 Hz; 30 sources, 29 detectors, 98 pairs",
     "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
    },
    {
     "what": "authors",
@@ -83,7 +80,7 @@
     "value": "Shimadzu",
     "quote": "Hemodynamic signals were acquired using a multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu Corp., Kyoto, Japan).",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
    },
    "verdict": "agree"
   },
@@ -94,7 +91,7 @@
     "value": "LABNIRS",
     "quote": "Hemodynamic signals were acquired using a multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu Corp., Kyoto, Japan).",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -112,9 +109,9 @@
     ],
     "quote": "each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm)",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 24 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 24 of text/nm000846__0.txt]"
    },
-   "verdict": "disagree"
+   "verdict": "agree"
   },
   {
    "fact": "device.sampling_rate_hz",
@@ -126,7 +123,7 @@
     "value": 37.04,
     "quote": "Signals were recorded at 27msec per sample.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 24 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 24 of text/nm000846__0.txt]"
    },
    "verdict": "disagree",
    "note": "stated as 27 ms per sample (= 37.04 Hz); the released export is at 10.75 Hz"
@@ -141,7 +138,7 @@
     "value": 30,
     "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
    },
    "verdict": "agree"
   },
@@ -155,7 +152,7 @@
     "value": 29,
     "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
    },
    "verdict": "agree"
   },
@@ -169,7 +166,7 @@
     "value": 98,
     "quote": "Optodes consisting of 30 emitters and 29 detectors were arranged in a custom matrix, providing a total of 98 acquisition channels.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
    },
    "verdict": "agree"
   },
@@ -180,7 +177,7 @@
     "value": 30,
     "quote": "Each participant was fitted with an optode cap with predefined channel distances of 3 cm.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 22 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -191,7 +188,7 @@
     "value": "optode holder cap",
     "quote": "Placement of the most anterior channel of the optode holder cap was centered 1 cm above nasion.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 23 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -206,7 +203,7 @@
     ],
     "quote": "The anatomical locations of optodes in relation to standard head landmarks including inion, nasion, Cz, and left (T3) and right (T4) ears, were determined for each participant",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
    },
    "verdict": "fill",
    "note": "landmarks for digitization (also inion, nasion); the most anterior channel was centred 1 cm above nasion"
@@ -221,7 +218,7 @@
     "value": "yes",
     "quote": "were determined for each participant using a Patriot 3D Digitizer (Polhemus, Colchester, VT)",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -232,7 +229,7 @@
     "value": "Polhemus Patriot 3D Digitizer",
     "quote": "were determined for each participant using a Patriot 3D Digitizer (Polhemus, Colchester, VT)",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 6, paragraph 26 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -247,7 +244,7 @@
     ],
     "quote": "to generate a 98-channel layout covering frontal, parietal, and temporal areas",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 25 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 5, paragraph 25 of text/nm000846__0.txt]"
    },
    "verdict": "fill",
    "note": "no occipital coverage"
@@ -262,7 +259,7 @@
     "value": 33,
     "quote": "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years; 100% righthanded [27]) participated in the experiment. || Data were collected from two additional subjects that did not contribute to behavioral or neuroimaging results",
     "location": "page 3",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
    },
    "verdict": "disagree",
    "note": "31 analysed (= release) + 2 recorded and excluded (response times above twice the group mean)"
@@ -274,7 +271,7 @@
     "value": 24.9,
     "quote": "mean age: 24.9 +/- 7.5 years",
     "location": "page 3",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
    },
    "verdict": "fill",
    "note": "31 analysed subjects"
@@ -286,7 +283,7 @@
     "value": 7.5,
     "quote": "mean age: 24.9 +/- 7.5 years",
     "location": "page 3",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -297,7 +294,7 @@
     "value": "years",
     "quote": "mean age: 24.9 +/- 7.5 years",
     "location": "page 3",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   },
@@ -308,7 +305,7 @@
     "value": "adults",
     "quote": "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years",
     "location": "page 3",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
    },
    "verdict": "fill"
   }
@@ -318,19 +315,19 @@
    "value": "Yale University Human Investigation Committee",
    "quote": "Participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC #1501015178)",
    "location": "page 3",
-   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
   },
   "protocol_number": {
    "value": "HIC #1501015178",
    "quote": "approved by the Yale University Human Investigation Committee (HIC #1501015178), which specifically approved this study",
    "location": "page 3",
-   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
   },
   "consent": {
    "value": "written informed consent",
    "quote": "Participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee",
    "location": "page 3",
-   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0173525&type=printable [paper copy (PDF); paper doi:10.1371/journal.pone.0173525; page 3, paragraph 14 of text/nm000846__0.txt]"
   }
  },
  "name_check": {

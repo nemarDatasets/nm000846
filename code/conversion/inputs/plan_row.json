@@ -13,6 +13,6 @@
  "size_gb": "1.92",
  "n_files": "215",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dataverse/10.17026_dans-x75-ksb6",
+ "local_path": "WORKSPACE/fnirs500-20261103/data/dataverse/10.17026_dans-x75-ksb6",
  "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex"
 }

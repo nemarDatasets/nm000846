@@ -30,7 +30,7 @@
       "confidence": "paper",
       "source": "paper doi:10.1371/journal.pone.0173525, page 5, paragraph 24 (paper/report match 2026-11-08)",
       "quote": "each emitter fiber connects to laser diodes at three wavelengths (780nm, 805nm, 830nm)",
-      "note": "paper/report match verdict disagree: the deposited data show [780, 805, 830]; the data were kept"
+      "note": "paper/report match verdict agree: the deposited data agree"
     },
     "device.sampling_rate_hz": {
       "value": 37.04,

@@ -1,7 +1,7 @@
 {
  "id": "dataverse_10_17026_dans_x75_ksb6",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_17026_dans_x75_ksb6/bids",
+ "tree": "bids",
  "n_recordings": 62,
  "n_read": 62,
  "read_errors": [],

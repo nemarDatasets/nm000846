@@ -13,7 +13,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0173525.txt) says: \"Raw optical density variations were translated into changes in relative chromophore concentrations using a modified Beer-Lambert equation, as described previously [32\u201334].\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper says: \"Raw optical density variations were translated into changes in relative chromophore concentrations using a modified Beer-Lambert equation, as described previously [32–34].\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
@@ -26,17 +26,16 @@
     {
       "DOI": "10.17026/dans-x75-ksb6",
       "URL": "https://doi.org/10.17026/DANS-X75-KSB6",
-      "Version": "1"
+      "Version": "2.1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0173525).",
   "EthicsApprovals": [
-    "Participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC #1501015178)",
-    "approved by the Yale University Human Investigation Committee (HIC #1501015178), which specifically approved this study"
+    "Participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC #1501015178), which specifically approved this study."
   ],
   "Funding": [
     "NIH Medical Scientist Training Program, T32GM007205",
     "National Institute of Mental Health, R01MH107513"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
