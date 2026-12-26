@@ -49,7 +49,6 @@
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1371/journal.pone.0173525).
 
 1.0.2	2026-11-08
-  - Paper/report match: code/paper_match/ (match.json: the facts-lane match made against commit de307a332e3e; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - text copy of the paper added (CC-BY); removed from the current version.
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName added to 62 sidecar files (descriptive fields stated by the paper); no value from the data changed.
