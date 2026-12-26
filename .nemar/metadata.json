@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public fNIRS data release investigating neural correlates of conflict between gestures and words. It contains oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system from 31 participants performing Color and Gesture tasks. The study examines a domain-specific role for a temporal-parietal complex in resolving conflict between spoken and gestural social cues.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system at about 10.75 Hz while participants performed Color and Gesture tasks. Raw optical density changes were converted to relative HbO and HbR concentration changes with a modified Beer-Lambert equation. The Shimadzu text exports were converted to SNIRF 1.1 with values left unchanged.",
+  "description": "A derivative BIDS-NIRS conversion of functional near-infrared spectroscopy data from 31 healthy participants performing a Gesture and a Color Stroop-type task. It contains relative oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system (98 source-detector pairs). The data support investigation of conflict processing between gestures and words, including the role of a temporal-parietal complex.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS system (30 sources, 29 detectors, 98 source-detector pairs, 196 HbO/HbR channels at 10.7527 Hz). Participants watched videos of an actor making affirmative or negative gestures with a spoken 'yes' or 'no' and judged the gesture meaning, or judged whether a word's colour was red or green, responding with the right hand. Optical density changes were converted to chromophore concentration changes with a modified Beer-Lambert equation, and the released text exports were converted to SNIRF unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,10 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "gesture"
+      "term": "Stroop task"
     },
     {
-      "term": "language"
+      "term": "gesture"
     },
     {
       "term": "conflict processing"
@@ -26,10 +26,12 @@
       "term": "temporal-parietal cortex"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
-      "term": "social cues"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -70,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.51 GB (325 files)"
+    "805 MB (126 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e407cc50269af99ff8bce4ebc973685fd878ea8954e6e8e9110c48f46ce77863"
+  "source_hash": "760bb11fe12b5848c7576d9f59059d26f8e9e53ce4812e1d1bd4d4743612a09e"
 }
