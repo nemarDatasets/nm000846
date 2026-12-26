@@ -4,7 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
-    "Noah, J."
+    "J. Dr. Noah"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17026/dans-x75-ksb6",
@@ -13,7 +13,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper says: \"Raw optical density variations were translated into changes in relative chromophore concentrations using a modified Beer-Lambert equation, as described previously [32–34].\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
+      "Description": "The Shimadzu text exports contain relative haemoglobin concentration changes. The paper describes conversion of optical density to concentrations using a modified Beer-Lambert equation. The extent of further processing in these exports is uncertain."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
@@ -25,7 +25,7 @@
   "SourceDatasets": [
     {
       "DOI": "10.17026/dans-x75-ksb6",
-      "URL": "https://doi.org/10.17026/DANS-X75-KSB6",
+      "URL": "https://doi.org/10.17026/dans-x75-ksb6",
       "Version": "2.1"
     }
   ],
@@ -37,5 +37,5 @@
     "NIH Medical Scientist Training Program, T32GM007205",
     "National Institute of Mental Health, R01MH107513"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.0"
 }

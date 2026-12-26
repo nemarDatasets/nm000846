@@ -1,11 +1,11 @@
 # Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex
 
-This derivative BIDS-NIRS dataset holds relative haemoglobin concentration changes (HbO and HbR) from 31 healthy participants who performed a Gesture and a Color Stroop-type task. It was converted to SNIRF from the text exports of a public release. The release holds processed haemoglobin values and no measured light intensities, so DatasetType is "derivative".
+This derivative BIDS-NIRS dataset holds relative haemoglobin concentration changes (HbO and HbR) from 31 healthy participants who performed a Gesture and a Color Stroop-type task. It was converted to SNIRF from the text exports of a public release. The text exports contain processed haemoglobin values. The SNIRF files contain no light intensity measurements.
 
 ## Source
 
-- Dataset: Noah, J. (2017). Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex. DANS Data Station Social Sciences and Humanities, version 2.1.
-- URL: https://doi.org/10.17026/DANS-X75-KSB6
+- Dataset: J. Dr. Noah (2017). Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex. DANS Data Station Social Sciences and Humanities, version 2.1.
+- URL: https://doi.org/10.17026/dans-x75-ksb6
 - DOI: 10.17026/dans-x75-ksb6
 - Licence stated by the source record: CC0-1.0. This copy is distributed under the same licence (see LICENSE).
 - Paper: Noah JA, Dravida S, Zhang X, Yahil S, Hirsch J (2017). Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex. PLOS ONE. https://doi.org/10.1371/journal.pone.0173525
@@ -20,7 +20,7 @@ This derivative BIDS-NIRS dataset holds relative haemoglobin concentration chang
 ## File organization
 
 ```
-dataset_description.json, participants.tsv, participants.json, README, CHANGES, LICENSE
+dataset_description.json, participants.tsv, participants.json, README.md, CHANGES, LICENSE
 sub-<label>/nirs/sub-<label>_task-<Color|Gesture>_nirs.snirf     recording
 sub-<label>/nirs/sub-<label>_task-<Color|Gesture>_nirs.json      acquisition metadata
 sub-<label>/nirs/sub-<label>_task-<Color|Gesture>_channels.tsv   channel table
@@ -37,14 +37,13 @@ In the gesture task, participants watched videos of an actor making an affirmati
 
 ## Participants
 
-- The paper describes "Thirty-one healthy subjects (14 male, 17 female; mean age: 24.9 +/- 7.5 years; 100% righthanded". Two additional recorded participants were excluded by the authors and are not in the release.
-- The release does not give age, sex or handedness per participant, so participants.tsv has only participant_id.
-- The release does not label participants. Each participant here is one Color and one Gesture export of the same day, paired by start time: paired exports start 7-30 min apart, and different sessions on one day start at least 60 min apart. Subject labels are sequential.
+The paper reports 31 participants in the analysis and two additional exclusions. The 62 exports give 31 recordings per task. They lack a common participant identifier, so the converter paired Color and Gesture recordings by acquisition day and proximity of start times. The two starts in each inferred pair were 7–30 minutes apart. The sequential labels describe those pairs. The pairing is an inference from timing and cannot independently establish identity. The participant table contains only participant_id.
 
 ## Scope of the conversion
 
-- Converted: all 62 text exports with haemoglobin time series.
-- Not converted and not included: 62 Shimadzu .OMM binaries, 62 protocol .csv files (each records 0 events), first-level SPM results (12 .img, 12 .hdr and 4 .mat files) and 1 repository archive. They are available from the source record.
+All 62 text exports in DANS 2.1 contributed HbO and HbR time series. The source also lists 62 native OMM files, 62 protocol CSVs, 12 IMG/HDR pairs, four MAT files and one ZIP archive. None of those additional files are included here.
+
+An earlier revision contained 60 OMM files whose names combined source codes with acquisition dates and times. Those files and all 12 previously unscreened IMG/HDR pairs were removed from the release tree. The 62 converted SNIRF recordings remain available here. The original files remain at DANS.
 
 ## Processing and conversion
 
@@ -55,15 +54,15 @@ In the gesture task, participants watched videos of an actor making an affirmati
 
 ## Events
 
-The exports have no event markers and the protocol files of the release record 0 events, so there are no events.tsv files. Task timing has to be taken from the paper.
+DANS describes a trigger column. The conversion review reports zeros and a start flag in the inspected Mark columns, and zero events in the protocol files. The conversion recovered no trial onsets from the 62 recordings. There are no events.tsv files. Figure 1 of the paper describes the task design.
 
 ## Optode positions
 
-The exports have no optode positions. Coordinates are n/a in optodes.tsv and NaN in the SNIRF files. Source-detector pairs are those listed in the export headers.
+The text exports supply no optode positions. The DANS description mentions coordinate files, but this conversion used only the text exports. Coordinates are n/a in optodes.tsv and NaN in the SNIRF files. Source-detector pairs are those listed in the export headers.
 
 ## Privacy
 
-Recording dates and times were not carried over to the BIDS files. The original release files, whose names contain acquisition dates and times, are not included.
+The SNIRF MeasurementDate and MeasurementTime fields contain `unknown`. The time axis measures seconds from recording start.
 
 ## Ethics
 
@@ -72,5 +71,3 @@ The paper states: "Participants provided written informed consent in accordance 
 ## Citation
 
 Please cite the source dataset and the paper listed under Source.
-
-- **Sampling frequency:** 10.75 Hz.
