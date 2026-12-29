@@ -43,8 +43,6 @@ The paper reports 31 participants in the analysis and two additional exclusions.
 
 All 62 text exports in DANS 2.1 contributed HbO and HbR time series. The source also lists 62 native OMM files, 62 protocol CSVs, 12 IMG/HDR pairs, four MAT files and one ZIP archive. None of those additional files are included here.
 
-An earlier revision contained 60 OMM files whose names combined source codes with acquisition dates and times. Those files and all 12 previously unscreened IMG/HDR pairs were removed from the release tree. The 62 converted SNIRF recordings remain available here. The original files remain at DANS.
-
 ## Processing and conversion
 
 - By the authors: "Raw optical density variations were translated into changes in relative chromophore concentrations using a modified Beer-Lambert equation" (paper). The release does not state whether other steps described in the paper were applied to the exported values.

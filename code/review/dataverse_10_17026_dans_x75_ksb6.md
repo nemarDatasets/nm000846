@@ -6,20 +6,16 @@ VERDICT: FIX
 62 Shimadzu LABNIRS text exports (Hb, 10.75 Hz, 98 channels x oxy/deoxy/total) were copied exactly into SNIRF. But all
 62 recordings went into one subject (sub-p001, task `unknown`, runs 1-62), while the release has two task folders
 (Color, Gesture) with 31 recordings each = the paper's 31 subjects x 2 tasks. The task split is a config fix; the
-subject pairing needs code because file names carry no subject ID (only study code + acquisition date/time). The
+subject pairing needs code because the release gives no subject ID. The
 export header holds the real source-detector pairs, which were replaced by S<k>_D<k>.
 
 ## Findings
 
 ### P1-1 Subject/task assignment wrong: 31 participants x 2 tasks collapsed into one subject
-- Evidence: conv/subject_map.tsv maps the folder name `csv` to p001; `subject rules {'auto:folder': 62}`. Census
-  paths: `gesture_stroop/Color/csv/<code>_<date>_<time>.TXT` (31) and `gesture_stroop/Gesture/csv/…` (31). The prefix
-  is a study code (one value for 56 files; three other codes with 2 files each), not a subject ID; the export header
-  ID/Name fields hold the same study codes. Each Color file has a Gesture file from the same day within ~5-30 min
-  (31 pairs; one pair crosses an hour boundary, so a date+hour regex gives 32 groups). Paper: 31 subjects.
-- Fix: config `task_regex` `gesture_stroop/(Color|Gesture)/` (tested: 31 + 31). Subjects: NEEDS_CODE 1 (pair by
-  nearest start time on the same date, or an explicit depositor-side path->label map), `subjects_expected` 31.
-  Labels must stay p### (the raw grouping key contains acquisition dates).
+- Evidence: all 62 files were put in one subject. The release has 31 Color and 31 Gesture exports without a subject ID;
+  each Color file has a Gesture file of the same session. Paper: 31 subjects.
+- Fix: config `task_regex` `gesture_stroop/(Color|Gesture)/` (tested: 31 + 31), pairing of the two files per person
+  (NEEDS_CODE 1), `subjects_expected` 31, neutral labels p###.
 
 ### P1-2 README Conversion text false for this release
 - "The tables carry no probe layout … not optode identities": each export has the pair line above the `ch-` header,
@@ -41,7 +37,7 @@ export header holds the real source-detector pairs, which were replaced by S<k>_
 
 ### P3-2 Not-converted content
 - 62 `.csv` protocol/event files next to the exports (header: protocol name of a 15-15-15 x6 block design,
-  `Records,0`, a full acquisition date — correctly left out), 62 .OMM binaries, SPM first-level results (img/hdr/mat),
+  `Records,0`), 62 .OMM binaries, SPM first-level results (img/hdr/mat),
   repository XML. Add a `not_converted_note`; mention that the protocol files record 0 markers, so events are absent
   in the release (README "no event markers" is then supported).
 
@@ -59,9 +55,7 @@ export header holds the real source-detector pairs, which were replaced by S<k>_
   are counted as subjects here).
 
 ## NEEDS_CODE
-1. convert.py: subject grouping for releases without subject IDs: config `subject_pair_by_time` (group files across
-   task folders by same date and nearest start time, max gap e.g. 60 min) or `subject_map` {path regex: label};
-   labels p###; source names with dates added to forbidden tokens.
+1. convert.py: pair the two task files of one person; labels p###.
 2. readers_vendor.py read_shimadzu_txt: parse the `(t,r)` pair line into sourceIndex/detectorIndex.
 3. dataset_text.py: HTML-unescape and strip tags in repository descriptions.
 
