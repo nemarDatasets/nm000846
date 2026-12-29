@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
-  "description": "A derivative BIDS-NIRS conversion of functional near-infrared spectroscopy data from 31 healthy participants performing a Gesture task and a Color Stroop-type task. The recordings contain relative oxy- and deoxyhaemoglobin concentration changes measured with a Shimadzu LABNIRS system (98 source-detector pairs), converted to SNIRF from the text exports of the public release. The study examined the neural correlates of conflict between gestures and words, with a focus on a temporal-parietal complex. No trial events could be recovered from the exports, so there are no events.tsv files, and the exports contain no optode coordinates (positions are n/a in optodes.tsv). The haemoglobin unit is not stated by the release; mM.cm in channels.tsv is taken from manufacturer documentation and is unconfirmed, so amplitudes should be interpreted with care.",
-  "methods_description": "Participants watched videos of an actor making affirmative or negative gestures while a voice said yes or no, and pressed a key to indicate the gesture's meaning. In the colour task they indicated whether a word's colour was red or green. Data were acquired with a Shimadzu LABNIRS system (30 sources, 29 detectors, 98 channel pairs, 10.75 Hz), and optical density was converted to relative chromophore concentrations using a modified Beer-Lambert equation. The released text exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "A derivative BIDS-NIRS conversion of fNIRS data from 31 healthy participants performing a Gesture and a Color Stroop-type conflict task. It contains relative oxy- and deoxyhaemoglobin concentration changes (HbO, HbR) recorded with a Shimadzu LABNIRS system, converted to SNIRF from the text exports of a public DANS release. The original study (Noah, Dravida, Zhang, Yahil & Hirsch, 2017) investigated a domain-specific role of a temporal-parietal complex in conflict between gestures and words. Caveats: the haemoglobin unit is not stated by the release (mM.cm is assumed from manufacturer documentation and is unconfirmed), no trial events could be recovered (no events.tsv), and optode coordinates are not available. Colour and Gesture recordings were paired into participants by acquisition timing, which is an inference.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS system (30 sources, 29 detectors, 98 source-detector pairs, 196 HbO/HbR channels at 10.7527 Hz). In the gesture task participants viewed videos of affirmative or negative gestures paired with spoken 'yes' or 'no' and indicated the gesture's meaning; in the colour task they indicated whether a word's colour was red or green. Text-export haemoglobin values were written to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,9 +13,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Stroop task"
@@ -31,6 +28,9 @@
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4cc2cf9fc23921bc4fa1a54fb456de446e1b9b77095dfbfd48791e98a346fe5a"
+  "source_hash": "96cc00834afbf2827cbb92b9641e348903064e53b1e672214b5b5eebbc418633"
 }
