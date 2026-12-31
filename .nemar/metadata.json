@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex",
-  "description": "A derivative BIDS-NIRS conversion of a public fNIRS dataset in which 31 healthy participants performed a Gesture task and a Color Stroop-type task. It contains relative oxygenated and deoxygenated haemoglobin concentration changes (HbO and HbR) recorded with a Shimadzu LABNIRS system. The data come from the study by Noah JA, Dravida S, Zhang X, Yahil S and Hirsch J (2017, PLOS ONE) on the neural correlates of conflict between gestures and words and the role of a temporal-parietal complex. The SNIRF files were converted from processed text exports and contain no light intensity measurements. The haemoglobin unit (mM.cm) is taken from manufacturer documentation and is unconfirmed by the source release.",
-  "methods_description": "Haemoglobin concentration changes were recorded with a Shimadzu LABNIRS system (30 sources, 29 detectors, 98 source-detector pairs; 196 channels sampled at 10.7527 Hz). Participants completed a gesture task, judging the meaning of affirmative or negative gestures paired with spoken yes/no, and a colour-word task, judging whether a word's colour was red or green. They responded with the right hand. Text exports were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "A derivative BIDS-NIRS conversion of fNIRS data from 31 healthy participants performing a Gesture and a Color Stroop-type conflict task. The dataset contains relative oxy- and deoxyhaemoglobin concentration changes (HbO, HbR) recorded with a Shimadzu LABNIRS system, converted to SNIRF from text exports of a public DANS release. It supports investigation of the temporal-parietal neural correlates of conflict between gestures and words.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS system (30 sources, 29 detectors, 98 source-detector pairs) at 10.7527 Hz. Participants watched videos of affirmative or negative gestures paired with spoken 'yes'/'no' and judged the gesture's meaning, or judged whether a word's colour was red or green, responding with a key press. Optical density changes were converted to relative chromophore concentrations using a modified Beer-Lambert equation. The text exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,22 +14,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
       "term": "Stroop task"
     },
     {
       "term": "gestures"
     },
     {
-      "term": "conflict processing"
+      "term": "cognitive conflict"
     },
     {
       "term": "temporal-parietal cortex"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
