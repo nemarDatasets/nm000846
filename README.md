@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000846-blue)](https://doi.org/10.82901/nemar.nm000846)
+
 # Neural correlates of conflict between gestures and words: A domain-specific role for a temporal-parietal complex
 
 This derivative BIDS-NIRS dataset holds relative haemoglobin concentration changes (HbO and HbR) from 31 healthy participants who performed a Gesture and a Color Stroop-type task. It was converted to SNIRF from the text exports of a public release. The text exports contain processed haemoglobin values. The SNIRF files contain no light intensity measurements.
